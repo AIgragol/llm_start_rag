@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "/home/gram/projects/llm_start_rag/venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.defaultKernel": "llm_start_rag",
+    "jupyter.kernels.trusted": [
+        "llm_start_rag"
+    ],
+    "jupyter.interactiveWindow.creationMode": "perFile",
+    "jupyter.jupyterServerType": "local"
+}
+
